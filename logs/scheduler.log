@@ -1,0 +1,42 @@
+[Thu Mar 26 18:15:42 2026] Task Scheduler starting with 4 worker threads
+[Thu Mar 26 18:15:42 2026] Task 2 started on thread 126011255543488
+[Thu Mar 26 18:15:42 2026] Task 3 started on thread 126011272328896
+[Thu Mar 26 18:15:42 2026] Task 1 started on thread 126011247150784
+[Thu Mar 26 18:15:42 2026] Task 4 started on thread 126011263936192
+[Thu Mar 26 18:15:42 2026] Task 2 completed on thread 126011255543488
+[Thu Mar 26 18:15:42 2026] Task 5 started on thread 126011255543488
+[Thu Mar 26 18:15:42 2026] Task 3 completed on thread 126011272328896
+[Thu Mar 26 18:15:42 2026] Task 6 started on thread 126011272328896
+[Thu Mar 26 18:15:42 2026] Task 4 completed on thread 126011263936192
+[Thu Mar 26 18:15:42 2026] Task 7 started on thread 126011263936192
+[Thu Mar 26 18:15:42 2026] Task 1 completed on thread 126011247150784
+[Thu Mar 26 18:15:42 2026] Task 8 started on thread 126011247150784
+[Thu Mar 26 18:15:43 2026] Task 5 completed on thread 126011255543488
+[Thu Mar 26 18:15:43 2026] Task 9 started on thread 126011255543488
+[Thu Mar 26 18:15:43 2026] Task 7 completed on thread 126011263936192
+[Thu Mar 26 18:15:43 2026] Task 10 started on thread 126011263936192
+[Thu Mar 26 18:15:43 2026] Task 6 completed on thread 126011272328896
+[Thu Mar 26 18:15:43 2026] Task 8 completed on thread 126011247150784
+[Thu Mar 26 18:15:43 2026] Task 9 completed on thread 126011255543488
+[Thu Mar 26 18:15:43 2026] Task 10 completed on thread 126011263936192
+[Thu Mar 26 18:15:42 2026] All tasks completed. Shutting down.
+[Thu Mar 26 18:18:23 2026] Task Scheduler starting with 4 worker threads
+[Thu Mar 26 18:18:23 2026] Enqueueing low priority routine tasks (priority 1)
+[Thu Mar 26 18:18:23 2026] Enqueueing HIGH priority failover tasks (priority 10)
+[Thu Mar 26 18:18:23 2026] [LOW] Routine task 1 started on thread 131841606547136
+[Thu Mar 26 18:18:23 2026] [LOW] Routine task 2 started on thread 131841598154432
+[Thu Mar 26 18:18:23 2026] [LOW] Routine task 3 started on thread 131841589761728
+[Thu Mar 26 18:18:23 2026] [LOW] Routine task 4 started on thread 131841581369024
+[Thu Mar 26 18:18:24 2026] [LOW] Routine task 3 completed
+[Thu Mar 26 18:18:24 2026] [HIGH] Failover task 1 started on thread 131841589761728
+[Thu Mar 26 18:18:24 2026] [LOW] Routine task 1 completed
+[Thu Mar 26 18:18:24 2026] [HIGH] Failover task 2 started on thread 131841606547136
+[Thu Mar 26 18:18:24 2026] [LOW] Routine task 4 completed
+[Thu Mar 26 18:18:24 2026] [HIGH] Failover task 3 started on thread 131841581369024
+[Thu Mar 26 18:18:24 2026] [LOW] Routine task 2 completed
+[Thu Mar 26 18:18:24 2026] [LOW] Routine task 5 started on thread 131841598154432
+[Thu Mar 26 18:18:24 2026] [HIGH] Failover task 2 completed
+[Thu Mar 26 18:18:24 2026] [HIGH] Failover task 1 completed
+[Thu Mar 26 18:18:24 2026] [HIGH] Failover task 3 completed
+[Thu Mar 26 18:18:24 2026] [LOW] Routine task 5 completed
+[Thu Mar 26 18:18:27 2026] All tasks completed. Shutting down.
